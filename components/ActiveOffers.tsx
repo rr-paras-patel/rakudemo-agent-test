@@ -8,8 +8,8 @@ export default function ActiveOffers() {
   const { activeList } = useActivations();
 
   return (
-    <section aria-labelledby="active-offers" className="space-y-3">
-      <h2 id="active-offers" className="text-lg font-bold text-slate-900">
+    <section aria-labelledby="active-offers" className="space-y-4">
+      <h2 id="active-offers" className="text-xl font-bold text-slate-900">
         Active cashback offers
       </h2>
       {activeList.length === 0 ? (
@@ -21,7 +21,7 @@ export default function ActiveOffers() {
           {activeList.map((a) => (
             <li
               key={a.storeId}
-              className="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-sm shadow-card ring-1 ring-slate-100"
+              className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 rounded-2xl bg-white px-5 py-4 text-sm shadow-card ring-1 ring-slate-100"
             >
               <Link href={`/stores/${a.storeId}`} className="font-semibold text-slate-900">
                 {a.storeName}
